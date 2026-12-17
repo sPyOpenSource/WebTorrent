@@ -318,6 +318,8 @@ export default function UploadForm({ onVideoCreated }: UploadFormProps) {
                   <option value="Sci-Fi">Sci-Fi</option>
                   <option value="Animation">Animation</option>
                   <option value="Comedy">Comedy</option>
+                  <option value="Action">Action</option>
+                  <option value="Documentary">Documentary</option>
                   <option value="Experimental">Experimental</option>
                 </select>
               </div>

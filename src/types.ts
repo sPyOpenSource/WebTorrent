@@ -24,6 +24,7 @@ export interface VideoTorrent {
   localFile?: File;    // The actual local file being seeded
   isLive?: boolean;    // Is this a live stream
   broadcasterId?: string; // WebSocket connection peer ID of the broadcaster
+  fallbackUrl?: string; // Optional WebSeed HTTP fallback URL
 }
 
 export interface TorrentStats {

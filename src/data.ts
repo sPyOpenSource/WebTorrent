@@ -51,7 +51,7 @@ export const INITIAL_VIDEOS: VideoTorrent[] = [
     views: 924855,
     duration: "9:56",
     uploadedAt: "1 year ago",
-    thumbnailUrl: "https://images.unsplash.com/photo-1590691566903-692bf52c283a?w=600&auto=format&fit=crop&q=80",
+    thumbnailUrl: "https://images.unsplash.com/photo-1452857297128-d9c29adba80b?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D$0?w=600&auto=format&fit=crop&q=80",
     comments: [
       {
         id: "cc1",
@@ -116,7 +116,205 @@ export const INITIAL_VIDEOS: VideoTorrent[] = [
         likes: 22
       }
     ]
+  },
+  {
+    id: "elephants-dream",
+    title: "Elephants Dream - First Blender Open Movie",
+    description: "Elephants Dream is the world's first open-source animated short film, produced by the Orange Open Movie Project in 2006. It follows Proog and Emo as they journey through a surreal, ever-shifting mechanical universe where reality bends to imagination and fear.",
+    magnetUrl: "magnet:?xt=urn:btih:acb47ba3958759fdf09f36eeb80fe51c45c1abc9&dn=Elephants+Dream&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/ElephantsDream/ed_hd.mp4",
+    category: "Experimental",
+    uploader: "Orange Open Movie Project",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 538410,
+    duration: "10:54",
+    uploadedAt: "3 years ago",
+    thumbnailUrl: "https://archive.org/download/ElephantsDream/ElephantsDream.thumbs/ed_hd_000180.jpg",
+    comments: [
+      {
+        id: "ed1",
+        author: "OpenSourceCinephile",
+        avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+        content: "The pioneer of open-source 3D cinema. Watching this streamed straight over WebRTC peers feels full circle.",
+        timestamp: "2 weeks ago",
+        likes: 27
+      }
+    ]
+  },
+  {
+    id: "spring",
+    title: "Spring - Poetic Fantasy Short by Blender Studio",
+    description: "Set in an ethereal alpine forest frozen in eternal fog, Spring tells the poetic, dialogue-free story of a young shepherdess and her loyal dog who confront ancient spirits to awaken the cycle of seasons.",
+    magnetUrl: "magnet:?xt=urn:btih:2ff4d6dcf744ba4e5bdeb5bc5e2daf11aa8c36d5&dn=Spring+Blender+Open+Movie&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4",
+    category: "Animation",
+    uploader: "Blender Studio",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 819240,
+    duration: "7:44",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/spring_blenderopenmovie/spring_blenderopenmovie.thumbs/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube_000238.jpg",
+    comments: [
+      {
+        id: "sp1",
+        author: "ShaderWizard",
+        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80",
+        content: "The volumetric lighting and foliage detail in Spring still look breathtaking. Zero-buffering playback!",
+        timestamp: "4 days ago",
+        likes: 34
+      }
+    ]
+  },
+  {
+    id: "sprite-fright",
+    title: "Sprite Fright - 80s Horror Comedy Short Film",
+    description: "When a rowdy group of teenagers ventures into an isolated British woodland, peaceful mushroom-like forest sprites decide to teach the loud intruders a wildly chaotic lesson in this Blender Studio comedy.",
+    magnetUrl: "magnet:?xt=urn:btih:b7a7563bb92a06b9a2f774647c14d2c2bdf422e9&dn=Sprite+Fright&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4",
+    category: "Comedy",
+    uploader: "Blender Studio",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 492310,
+    duration: "10:30",
+    uploadedAt: "7 months ago",
+    thumbnailUrl: "https://archive.org/download/sprite-fright/sprite-fright.thumbs/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p_000298.jpg",
+    comments: [
+      {
+        id: "sf1",
+        author: "IndieAnimator",
+        avatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+        content: "The expressive stylized animation and comedic timing here are hilarious.",
+        timestamp: "1 week ago",
+        likes: 18
+      }
+    ]
+  },
+  {
+    id: "agent-327",
+    title: "Agent 327: Operation Barbershop - Spy Action Short",
+    description: "Secret agent Hendrik IJzerbroot—codename Agent 327—drops into a seemingly ordinary Amsterdam barbershop only to find himself ambushed by an eccentric syndicate of assassins in a high-octane brawl.",
+    magnetUrl: "magnet:?xt=urn:btih:b73984352d68328c1e387ef4ce7e49ab97531f87&dn=Agent+327+Operation+Barbershop&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/agent327operationbarbershop/agent327-1080.mp4",
+    category: "Action",
+    uploader: "Blender Institute",
+    uploaderAvatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80",
+    views: 684500,
+    duration: "3:52",
+    uploadedAt: "11 months ago",
+    thumbnailUrl: "https://archive.org/download/agent327operationbarbershop/agent327operationbarbershop.thumbs/agent327-1080_000119.jpg",
+    comments: [
+      {
+        id: "ag1",
+        author: "ActionFrame",
+        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80",
+        content: "Every single punch and camera whip in that barbershop fight is pure cinema!",
+        timestamp: "6 days ago",
+        likes: 29
+      }
+    ]
+  },
+  {
+    id: "caminandes-1",
+    title: "Caminandes 1: Llama Drama",
+    description: "In the sweeping deserts of Patagonia, Koro the determined llama tries everything in his power to cross a lonely desert highway without getting outsmarted by oncoming traffic or an armadillo.",
+    magnetUrl: "magnet:?xt=urn:btih:770e7732295e02896e63eb9683d465d55e183dd0&dn=Caminandes+1+Llama+Drama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+    category: "Comedy",
+    uploader: "Pablo Vazquez & Blender",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 312900,
+    duration: "1:30",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/Caminandes1LlamaDrama/Caminandes1LlamaDrama.thumbs/01_llama_drama_1080p_000049.jpg",
+    comments: [
+      {
+        id: "cm1",
+        author: "PatagoniaFan",
+        avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80",
+        content: "Short, sweet, and classic Looney Tunes energy in 1080p!",
+        timestamp: "1 month ago",
+        likes: 11
+      }
+    ]
+  },
+  {
+    id: "caminandes-2",
+    title: "Caminandes 2: Gran Dillama",
+    description: "Koro the llama returns to the Patagonian steppes, facing a stubborn barbed-wire fence standing between him and the tastiest wildflowers on the other side.",
+    magnetUrl: "magnet:?xt=urn:btih:0c9f5c6e83cf2a26061253388aab23bc5446d2ab&dn=Caminandes+2+Gran+Dillama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4",
+    category: "Animation",
+    uploader: "Pablo Vazquez & Blender",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 287400,
+    duration: "2:26",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/Caminandes2GranDillama/Caminandes2GranDillama.thumbs/02_gran_dillama_1080p_000087.jpg",
+    comments: []
+  },
+  {
+    id: "caminandes-3",
+    title: "Caminandes 3: Llamigos",
+    description: "Winter arrives in Patagonia, and Koro meets Oti, a feisty Magellanic penguin, sparking a hilarious rivalry over the last bright red berry in the snow.",
+    magnetUrl: "magnet:?xt=urn:btih:0130475d38a4ceaa39db722734170ef9fbe8babc&dn=Caminandes+3+Llamigos&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+    category: "Comedy",
+    uploader: "Blender Institute",
+    uploaderAvatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80",
+    views: 405620,
+    duration: "2:30",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/CaminandesLlamigos/CaminandesLlamigos.thumbs/Caminandes_%20Llamigos-1080p_000087.jpg",
+    comments: []
+  },
+  {
+    id: "trip-to-the-moon",
+    title: "A Trip to the Moon (1902) - Georges Méliès Classic",
+    description: "Georges Méliès' landmark 1902 French silent sci-fi adventure film. A group of eccentric astronomers launch themselves to the Moon inside a giant cannon-propelled capsule and encounter the Selenites.",
+    magnetUrl: "magnet:?xt=urn:btih:a6c2e9077e4a49a216b8427dcfc95768beb462b1&dn=A+Trip+to+the+Moon+1902&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/ATripToTheMoonGeorgeMelies/A%20Trip%20to%20the%20Moon-George%20M%C3%A9li%C3%A8s.mp4",
+    category: "Sci-Fi",
+    uploader: "Public Domain Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&auto=format&fit=crop&q=80",
+    views: 512890,
+    duration: "12:52",
+    uploadedAt: "5 years ago",
+    thumbnailUrl: "https://archive.org/download/ATripToTheMoonGeorgeMelies/ATripToTheMoonGeorgeMelies.thumbs/A%20Trip%20to%20the%20Moon-George%20M%C3%A9li%C3%A8s_000387.jpg",
+    comments: [
+      {
+        id: "tm1",
+        author: "FilmHistorian",
+        avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80",
+        content: "1902 practical effects preserved forever on decentralized peers. Cinema history!",
+        timestamp: "3 weeks ago",
+        likes: 41
+      }
+    ]
+  },
+  {
+    id: "apollo-11-moonwalk",
+    title: "Apollo 11 Moonwalk - Restored NASA EVA Mission Footage",
+    description: "Restored original NASA television broadcast of the historic July 20, 1969 Apollo 11 Lunar Surface EVA, capturing Neil Armstrong and Buzz Aldrin taking humanity's first steps on the Moon.",
+    magnetUrl: "magnet:?xt=urn:btih:2b3fdc12533b05e0e095733f09ccb6b0be9f08d5&dn=Restored+Apollo+11+Moonwalk&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon/Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon.mp4",
+    category: "Documentary",
+    uploader: "NASA Historical Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+    views: 1120450,
+    duration: "3:02:30",
+    uploadedAt: "4 years ago",
+    thumbnailUrl: "https://archive.org/download/nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon/nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon.thumbs/Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon_005575.jpg",
+    comments: [
+      {
+        id: "ap1",
+        author: "OrbitalTelemetry",
+        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+        content: "Unbelievable archival quality. Streaming raw space exploration history without central CDNs.",
+        timestamp: "5 days ago",
+        likes: 53
+      }
+    ]
   }
 ];
 
-export const CATEGORIES = ["All", "Animation", "Comedy", "Sci-Fi", "Experimental", "Self-Seeded"];
+export const CATEGORIES = ["All", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];
