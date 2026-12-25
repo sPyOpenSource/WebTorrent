@@ -314,7 +314,145 @@ export const INITIAL_VIDEOS: VideoTorrent[] = [
         likes: 53
       }
     ]
+  },
+  {
+    id: "wing-it",
+    title: "Wing It! - Cat & Dog Rocket Adventure (Blender Studio)",
+    description: "An exuberant cat sets out to launch a homemade rocket ship while her skeptical, sleepy dog tries to keep everything from falling apart in this colorful, family-friendly animated short from Blender Studio.",
+    magnetUrl: "magnet:?xt=urn:btih:5d2232a8c78f5f416fb96abf79ac9b4ec03503aa&dn=Wing+It+Blender+Open+Movie&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/wing_it/wing_it.mp4",
+    category: "Kids",
+    uploader: "Blender Studio",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 428600,
+    duration: "3:58",
+    uploadedAt: "8 months ago",
+    thumbnailUrl: "https://archive.org/download/wing_it/wing_it.thumbs/wing_it_000148.jpg",
+    comments: [
+      {
+        id: "wi1",
+        author: "FamilyMovieNight",
+        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80",
+        content: "My kids replayed this three times in a row! The cat and dog duo are hilarious and the animation is gorgeous.",
+        timestamp: "3 days ago",
+        likes: 24
+      }
+    ]
+  },
+  {
+    id: "glass-half",
+    title: "Glass Half - Silly Art Museum Cartoon Short",
+    description: "Two passionate art critics take a simple walk through a gallery and turn every sculpture and painting into a hilarious debate of imagination in this slapstick cartoon short for all ages.",
+    magnetUrl: "magnet:?xt=urn:btih:79422985eb97af388efcb6966e1d10f8028d0be2&dn=Glass+Half&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/GlassHalf1080p/Glass%20Half-1080p.mp4",
+    category: "Kids",
+    uploader: "Blender Institute",
+    uploaderAvatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80",
+    views: 319420,
+    duration: "3:13",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/GlassHalf1080p/GlassHalf1080p.thumbs/Glass%20Half-1080p_000117.jpg",
+    comments: []
+  },
+  {
+    id: "steamboat-willie",
+    title: "Steamboat Willie (1928) - Classic Cartoon",
+    description: "The iconic 1928 black-and-white musical cartoon that introduced synchronized sound to animation, starring a cheerful steamboat deckhand whistling his way down the river.",
+    magnetUrl: "magnet:?xt=urn:btih:413100958af140d8b3a096ee73942121db518c9f&dn=Steamboat+Willie+1928&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/steamboat-willie-mickey/01%20-%20Steamboat%20Willie.mp4",
+    category: "Kids",
+    uploader: "Classic Animation Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 964200,
+    duration: "7:47",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/steamboat-willie-mickey/steamboat-willie-mickey.thumbs/01%20-%20Steamboat%20Willie_000267.jpg",
+    comments: [
+      {
+        id: "sw1",
+        author: "RetroToons",
+        avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+        content: "Now in the public domain and streaming smoothly to kids and animation fans everywhere!",
+        timestamp: "1 week ago",
+        likes: 38
+      }
+    ]
+  },
+  {
+    id: "popeye-sindbad",
+    title: "Popeye the Sailor Meets Sindbad the Sailor (1936)",
+    description: "In this lively Technicolor cartoon adventure, Sindbad the Sailor boasts that he is the bravest sailor on the seven seas until Popeye and Olive Oyl sail to his island to settle the score.",
+    magnetUrl: "magnet:?xt=urn:btih:c08fe20f842291f1aa21ab75e9be236fda5619e5&dn=Popeye+Meets+Sindbad+the+Sailor+1936&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/POPEYEMeetsSindbadTheSailor1936/POPEYE%20meets%20Sindbad%20The%20Sailor%20(1936).mp4",
+    category: "Kids",
+    uploader: "Fleischer Classics",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 742100,
+    duration: "16:33",
+    uploadedAt: "3 years ago",
+    thumbnailUrl: "https://archive.org/download/POPEYEMeetsSindbadTheSailor1936/POPEYEMeetsSindbadTheSailor1936.thumbs/POPEYE%20meets%20Sindbad%20The%20Sailor%20(1936)_000510.jpg",
+    comments: []
+  },
+  {
+    id: "rudolph-1948",
+    title: "Rudolph the Red-Nosed Reindeer (1948) - Classic Short",
+    description: "The beloved Max Fleischer animated holiday tale about Rudolph, the cheerful young reindeer whose glowing red nose saves Santa's sleigh on a foggy Christmas Eve.",
+    magnetUrl: "magnet:?xt=urn:btih:fd0d8803d8f715e40860a5c348d5bd90ff251a63&dn=Rudolph+the+Red-Nosed+Reindeer+1948&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/RudolphTheRed-nosedReindeer1948/RudolphTheRed-nosedReindeer1948_512kb.mp4",
+    category: "Kids",
+    uploader: "Vintage Holiday Toons",
+    uploaderAvatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80",
+    views: 681340,
+    duration: "8:12",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/RudolphTheRed-nosedReindeer1948/RudolphTheRed-nosedReindeer1948.thumbs/RudolphTheRed-nosedReindeer1948_000240.jpg",
+    comments: []
+  },
+  {
+    id: "casper-friendly-ghost",
+    title: "Casper: The Friendly Ghost (1945) - First Cartoon",
+    description: "Unlike the other ghosts who love to spook, sweet little Casper only wants to make friends—until he meets two friendly children, Bonnie and Johnny, who welcome him to play.",
+    magnetUrl: "magnet:?xt=urn:btih:4e0fa5f3e5763842b80fcdc1fb8c3ccbddab0f99&dn=Casper+The+Friendly+Ghost+1945&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/casper-the-friendly-ghost-1945/CASPER%20-%20the%20friendly%20ghost%2C%20%201945.mp4",
+    category: "Kids",
+    uploader: "Classic Animation Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80",
+    views: 356890,
+    duration: "9:21",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/casper-the-friendly-ghost-1945/casper-the-friendly-ghost-1945.thumbs/CASPER%20-%20the%20friendly%20ghost%2C%20%201945_000269.jpg",
+    comments: []
+  },
+  {
+    id: "gullivers-travels",
+    title: "Gulliver's Travels (1939) - Full Animated Feature",
+    description: "After a shipwreck washes Lemuel Gulliver ashore in the tiny kingdom of Lilliput, he becomes a gentle giant helping two feuding royal families unite in this colorful 1939 animated classic.",
+    magnetUrl: "magnet:?xt=urn:btih:db466a4f449a25cac1bf79283e6318c9b9a72bb7&dn=Gullivers+Travels+1939&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/GulliversTravels1939512kb/GulliversTravels1939_512kb.mp4",
+    category: "Kids",
+    uploader: "Fleischer Classics",
+    uploaderAvatar: "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&auto=format&fit=crop&q=80",
+    views: 504720,
+    duration: "1:16:23",
+    uploadedAt: "4 years ago",
+    thumbnailUrl: "https://archive.org/download/GulliversTravels1939512kb/GulliversTravels1939512kb.thumbs/GulliversTravels1939_002334.jpg",
+    comments: []
+  },
+  {
+    id: "oswald-oh-teacher",
+    title: "Oswald the Lucky Rabbit: Oh Teacher (1927)",
+    description: "Join Oswald the Lucky Rabbit on a playful bike ride to school filled with silly mishaps and charming vintage slapstick comedy.",
+    magnetUrl: "magnet:?xt=urn:btih:2a5504148d93fb1418c924bb97d2e7cb8e384e02&dn=Oswald+Oh+Teacher+1927&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932.mp4",
+    category: "Kids",
+    uploader: "Vintage Cartoons Hub",
+    uploaderAvatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+    views: 218300,
+    duration: "5:46",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/OswaldTheLuckyRabbitInOhTeacher.thumbs/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932_000176.jpg",
+    comments: []
   }
 ];
 
-export const CATEGORIES = ["All", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];
+export const CATEGORIES = ["All", "Kids", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];

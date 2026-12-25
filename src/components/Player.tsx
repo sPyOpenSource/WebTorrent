@@ -145,7 +145,15 @@ export default function Player({ video, onStatsUpdate, liveSwarmStats }: PlayerP
       "caminandes-2": "https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4",
       "caminandes-3": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
       "trip-to-the-moon": "https://archive.org/download/ATripToTheMoonGeorgeMelies/A%20Trip%20to%20the%20Moon-George%20M%C3%A9li%C3%A8s.mp4",
-      "apollo-11-moonwalk": "https://archive.org/download/nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon/Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon.mp4"
+      "apollo-11-moonwalk": "https://archive.org/download/nasa_tv-Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon/Restored_Apollo_11_Moonwalk_-_Original_NASA_EVA_Mission_Video_-_Walking_on_the_Moon.mp4",
+      "wing-it": "https://archive.org/download/wing_it/wing_it.mp4",
+      "glass-half": "https://archive.org/download/GlassHalf1080p/Glass%20Half-1080p.mp4",
+      "steamboat-willie": "https://archive.org/download/steamboat-willie-mickey/01%20-%20Steamboat%20Willie.mp4",
+      "popeye-sindbad": "https://archive.org/download/POPEYEMeetsSindbadTheSailor1936/POPEYE%20meets%20Sindbad%20The%20Sailor%20(1936).mp4",
+      "rudolph-1948": "https://archive.org/download/RudolphTheRed-nosedReindeer1948/RudolphTheRed-nosedReindeer1948_512kb.mp4",
+      "casper-friendly-ghost": "https://archive.org/download/casper-the-friendly-ghost-1945/CASPER%20-%20the%20friendly%20ghost%2C%20%201945.mp4",
+      "gullivers-travels": "https://archive.org/download/GulliversTravels1939512kb/GulliversTravels1939_512kb.mp4",
+      "oswald-oh-teacher": "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932.mp4"
     };
 
     let fallbackTriggered = false;
