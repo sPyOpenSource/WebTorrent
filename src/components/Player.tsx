@@ -153,7 +153,25 @@ export default function Player({ video, onStatsUpdate, liveSwarmStats }: PlayerP
       "rudolph-1948": "https://archive.org/download/RudolphTheRed-nosedReindeer1948/RudolphTheRed-nosedReindeer1948_512kb.mp4",
       "casper-friendly-ghost": "https://archive.org/download/casper-the-friendly-ghost-1945/CASPER%20-%20the%20friendly%20ghost%2C%20%201945.mp4",
       "gullivers-travels": "https://archive.org/download/GulliversTravels1939512kb/GulliversTravels1939_512kb.mp4",
-      "oswald-oh-teacher": "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932.mp4"
+      "oswald-oh-teacher": "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932.mp4",
+      "minnie-the-moocher": "https://archive.org/download/bb_minnie_the_moocher/bb_minnie_the_moocher_512kb.mp4",
+      "st-james-infirmary-blues": "https://archive.org/download/bb_snow_white/bb_snow_white_512kb.mp4",
+      "louis-armstrong-shine": "https://archive.org/download/1083SoundieShineLouisArmstrong/1083_Soundie_Shine_Louis_Armstrong.mp4",
+      "fats-waller-aint-misbehavin": "https://archive.org/download/FATS_WALLER_Aint_Misbehavin_1943/FATS_WALLER_Aint_Misbehavin_1943.mp4",
+      "bessie-smith-st-louis-blues": "https://archive.org/download/st-louis-blues-1929/st-louis-blues-1929.ia.mp4",
+      "oskar-fischinger-optical-poem": "https://archive.org/download/1937OSKARFISCHINGERANOPTICALPOEM/1937_OSKAR%20FISCHINGER_AN%20OPTICAL%20POEM.mp4",
+      "marimba-queens-soundie": "https://archive.org/download/SoundieF/SoundieF.mp4",
+      "sita-sings-the-blues": "https://archive.org/download/Sita_Sings_the_Blues/SITA_SINGS_MOVIE_ONLY.mp4",
+      "harry-potter-balenciaga": "https://archive.org/download/youtube-iE39q-IKOzA/iE39q-IKOzA.mp4",
+      "dune-balenciaga": "https://archive.org/download/youtube-6xxTwO4r88E/6xxTwO4r88E.mp4",
+      "breaking-bad-balenciaga": "https://archive.org/download/youtube-ZUVMKuY6QvU/ZUVMKuY6QvU.mp4",
+      "lotr-balenciaga": "https://archive.org/download/youtube-Tm6BlRMEny0/Tm6BlRMEny0.mp4",
+      "rick-and-morty-panavision": "https://archive.org/download/youtube-hHoltw65Wwg/hHoltw65Wwg.mp4",
+      "futurama-panavision": "https://archive.org/download/youtube-eSq26Owny68/eSq26Owny68.mp4",
+      "indiana-jones-panavision": "https://archive.org/download/youtube-F_h9ONw5y3w/F_h9ONw5y3w.mp4",
+      "friends-panavision": "https://archive.org/download/youtube-NCAW7WGmV3E/NCAW7WGmV3E.mp4",
+      "mandalorian-panavision": "https://archive.org/download/youtube-S4KNggpIUK0/S4KNggpIUK0.mp4",
+      "will-smith-spaghetti": "https://archive.org/download/will-smith-eating-spaghetti/Will%20Smith%20Eating%20Spaghetti%20Ai%20Video%202024.mp4"
     };
 
     let fallbackTriggered = false;

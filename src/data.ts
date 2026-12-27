@@ -452,7 +452,340 @@ export const INITIAL_VIDEOS: VideoTorrent[] = [
     uploadedAt: "2 years ago",
     thumbnailUrl: "https://archive.org/download/OswaldTheLuckyRabbitInOhTeacher/OswaldTheLuckyRabbitInOhTeacher.thumbs/Winkler-OswaldTheLuckyRabbit-02-OhTeacher1927disneysoundEffectsAddedIn1932_000176.jpg",
     comments: []
+  },
+  {
+    id: "minnie-the-moocher",
+    title: "Cab Calloway & Betty Boop: Minnie the Moocher (1932)",
+    description: "An iconic early music video pairing Cab Calloway's live-action swing orchestra performance and rotoscoped dance moves with surreal Fleischer Studios animation.",
+    magnetUrl: "magnet:?xt=urn:btih:cd56acdc015267fee39856f6d2c9f98c9352647b&dn=Minnie+the+Moocher+1932&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/bb_minnie_the_moocher/bb_minnie_the_moocher_512kb.mp4",
+    category: "Music",
+    uploader: "Jazz Film Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 642810,
+    duration: "7:46",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/bb_minnie_the_moocher/bb_minnie_the_moocher.thumbs/bb_minnie_the_moocher_000240.jpg",
+    comments: [
+      {
+        id: "mm1",
+        author: "SwingCollector",
+        avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+        content: "Hi-de-hi-de-hi-de-ho! Cab Calloway's rotoscoped walrus dance still looks unreal nearly a century later.",
+        timestamp: "4 days ago",
+        likes: 47
+      }
+    ]
+  },
+  {
+    id: "st-james-infirmary-blues",
+    title: "Cab Calloway: St. James Infirmary Blues (Snow-White, 1933)",
+    description: "Featuring Cab Calloway's haunting rendition of St. James Infirmary Blues, this landmark 1933 Fleischer musical short blends jazz storytelling with fluid, dreamlike animation.",
+    magnetUrl: "magnet:?xt=urn:btih:281bc50683356c29af4c24bab32a21b3fbcf1ffa&dn=Betty+Boop+Snow+White+1933&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/bb_snow_white/bb_snow_white_512kb.mp4",
+    category: "Music",
+    uploader: "Jazz Film Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 589400,
+    duration: "7:04",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/bb_snow_white/bb_snow_white.thumbs/bb_snow_white_000210.jpg",
+    comments: []
+  },
+  {
+    id: "louis-armstrong-shine",
+    title: "Louis Armstrong - Shine (1940s Soundie Music Video)",
+    description: "A vibrant vintage Soundie—the 1940s precursor to modern music videos—capturing Louis Armstrong's dazzling trumpet solo and unmistakable vocals on Shine.",
+    magnetUrl: "magnet:?xt=urn:btih:c85f78ce3dcf3063901eda5307c4a235d28e132d&dn=Soundie+Shine+Louis+Armstrong&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/1083SoundieShineLouisArmstrong/1083_Soundie_Shine_Louis_Armstrong.mp4",
+    category: "Music",
+    uploader: "Soundies Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 318750,
+    duration: "2:55",
+    uploadedAt: "11 months ago",
+    thumbnailUrl: "https://archive.org/download/1083SoundieShineLouisArmstrong/1083SoundieShineLouisArmstrong.thumbs/1083_Soundie_Shine_Louis_Armstrong_000087.jpg",
+    comments: [
+      {
+        id: "la1",
+        author: "BrassSection",
+        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80",
+        content: "Pure joy from start to finish. Nothing beats Satchmo live in a classic jukebox music film!",
+        timestamp: "1 week ago",
+        likes: 26
+      }
+    ]
+  },
+  {
+    id: "fats-waller-aint-misbehavin",
+    title: "Fats Waller - Ain't Misbehavin' (1943 Soundie)",
+    description: "Stride piano legend Fats Waller lights up the screen with his signature charm and virtuosity in this classic 1943 Soundie musical film.",
+    magnetUrl: "magnet:?xt=urn:btih:5b3f6344b90204c0460d7f3f9212b7025118337b&dn=Fats+Waller+Aint+Misbehavin+1943&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/FATS_WALLER_Aint_Misbehavin_1943/FATS_WALLER_Aint_Misbehavin_1943.mp4",
+    category: "Music",
+    uploader: "Soundies Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 274300,
+    duration: "2:46",
+    uploadedAt: "9 months ago",
+    thumbnailUrl: "https://archive.org/download/FATS_WALLER_Aint_Misbehavin_1943/FATS_WALLER_Aint_Misbehavin_1943.thumbs/FATS_WALLER_Aint_Misbehavin_1943_000087.jpg",
+    comments: []
+  },
+  {
+    id: "bessie-smith-st-louis-blues",
+    title: "Bessie Smith - St. Louis Blues (1929 Musical Short)",
+    description: "The sole surviving film appearance of the Empress of the Blues, Bessie Smith, accompanied by James P. Johnson and the Hall Johnson Choir in a powerful performance of W.C. Handy's classic.",
+    magnetUrl: "magnet:?xt=urn:btih:b1e825f4b9586dc303af0b56d2e92aba8a9a27c8&dn=St+Louis+Blues+1929+Bessie+Smith&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/st-louis-blues-1929/st-louis-blues-1929.ia.mp4",
+    category: "Music",
+    uploader: "Blues Heritage Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80",
+    views: 342190,
+    duration: "16:00",
+    uploadedAt: "3 years ago",
+    thumbnailUrl: "https://archive.org/download/st-louis-blues-1929/st-louis-blues-1929.thumbs/st-louis-blues-1929_000540.jpg",
+    comments: []
+  },
+  {
+    id: "oskar-fischinger-optical-poem",
+    title: "Oskar Fischinger - An Optical Poem (Franz Liszt, 1938)",
+    description: "A hypnotic abstract visual music film by pioneer Oskar Fischinger, choreographing vivid geometric paper cut-outs in precise sync with Franz Liszt's Hungarian Rhapsody No. 2.",
+    magnetUrl: "magnet:?xt=urn:btih:cdb3e1331109fc7cd370b3e22e6a3405c65b3319&dn=An+Optical+Poem+1938&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/1937OSKARFISCHINGERANOPTICALPOEM/1937_OSKAR%20FISCHINGER_AN%20OPTICAL%20POEM.mp4",
+    category: "Music",
+    uploader: "Visual Music Collective",
+    uploaderAvatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80",
+    views: 215640,
+    duration: "6:23",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/1937OSKARFISCHINGERANOPTICALPOEM/1937OSKARFISCHINGERANOPTICALPOEM.thumbs/1937_OSKAR%20FISCHINGER_AN%20OPTICAL%20POEM_000207.jpg",
+    comments: [
+      {
+        id: "of1",
+        author: "SynthVisuals",
+        avatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+        content: "The original music visualizer—every single shape dances perfectly to the orchestra!",
+        timestamp: "5 days ago",
+        likes: 31
+      }
+    ]
+  },
+  {
+    id: "marimba-queens-soundie",
+    title: "Reg Kehoe & His Marimba Queens (Classic Soundie)",
+    description: "An energetic vintage performance reel starring Reg Kehoe and His Marimba Queens delivering rapid-fire ensemble marimba harmonies in classic 1940s jukebox style.",
+    magnetUrl: "magnet:?xt=urn:btih:01b7024873a31450683fa398a0d895a4cbf97191&dn=Reg+Kehoe+Marimba+Queens+Soundie&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/SoundieF/SoundieF.mp4",
+    category: "Music",
+    uploader: "Soundies Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80",
+    views: 198420,
+    duration: "2:24",
+    uploadedAt: "2 years ago",
+    thumbnailUrl: "https://archive.org/download/SoundieF/SoundieF.thumbs/SoundieF_000060.jpg",
+    comments: []
+  },
+  {
+    id: "sita-sings-the-blues",
+    title: "Sita Sings the Blues - Animated Musical Feature",
+    description: "Nina Paley's acclaimed, free-culture animated musical film weaving together the ancient epic of the Ramayana and Annette Hanshaw's iconic 1920s jazz vocals.",
+    magnetUrl: "magnet:?xt=urn:btih:4f10f81747bffafccfe3cf09ff076d439e5589d3&dn=Sita+Sings+the+Blues&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/Sita_Sings_the_Blues/SITA_SINGS_MOVIE_ONLY.mp4",
+    category: "Music",
+    uploader: "Nina Paley (CC0)",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 892340,
+    duration: "1:21:31",
+    uploadedAt: "3 years ago",
+    thumbnailUrl: "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues.thumbs/Sita_Sings_the_Blues_720p_003242.jpg",
+    comments: [
+      {
+        id: "sb1",
+        author: "FreeCultureFan",
+        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80",
+        content: "A masterpiece of independent animation and timeless 1920s jazz music.",
+        timestamp: "2 weeks ago",
+        likes: 44
+      }
+    ]
+  },
+  {
+    id: "harry-potter-balenciaga",
+    title: "Harry Potter by Balenciaga (AI Parody)",
+    description: "The viral AI-generated fashion trailer parody that reimagines Hogwarts wizards as deadpan, high-fashion couture models striding down smoky catwalks in oversized shades.",
+    magnetUrl: "magnet:?xt=urn:btih:13c991df135b9ae23ad58e2e8b4c5582f49f2f24&dn=Harry+Potter+by+Balenciaga&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-iE39q-IKOzA/iE39q-IKOzA.mp4",
+    category: "AI Parody",
+    uploader: "AI Parody Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+    views: 1842300,
+    duration: "0:54",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/youtube-iE39q-IKOzA/youtube-iE39q-IKOzA.thumbs/iE39q-IKOzA_000031.jpg",
+    comments: [
+      {
+        id: "hpb1",
+        author: "MemeArchivist",
+        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+        content: "You're a model, Harry. The deadpan nodding and electronic beat are instant internet hall of fame.",
+        timestamp: "3 days ago",
+        likes: 88
+      }
+    ]
+  },
+  {
+    id: "dune-balenciaga",
+    title: "Dune by Balenciaga (AI Parody)",
+    description: "Arrakis meets Paris Fashion Week in this deadpan AI-generated parody reimagining desert warriors and sandstorms as avant-garde haute couture.",
+    magnetUrl: "magnet:?xt=urn:btih:a385453fde083dad5590285fcaccaf99f35ef5cb&dn=Dune+by+Balenciaga&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-6xxTwO4r88E/6xxTwO4r88E.mp4",
+    category: "AI Parody",
+    uploader: "AI Parody Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+    views: 943120,
+    duration: "1:14",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/youtube-6xxTwO4r88E/youtube-6xxTwO4r88E.thumbs/6xxTwO4r88E_000044.jpg",
+    comments: []
+  },
+  {
+    id: "breaking-bad-balenciaga",
+    title: "Breaking Bad by Balenciaga (AI Parody)",
+    description: "Walter White and Jesse Pinkman trade lab gear for sculptural trench coats and sunglasses in this tongue-in-cheek AI-generated fashion trailer parody.",
+    magnetUrl: "magnet:?xt=urn:btih:ac8bf39fe2b97cba85d7d186da8594f5416ed446&dn=Breaking+Bad+by+Balenciaga&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-ZUVMKuY6QvU/ZUVMKuY6QvU.mp4",
+    category: "AI Parody",
+    uploader: "AI Parody Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+    views: 782450,
+    duration: "1:08",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/youtube-ZUVMKuY6QvU/youtube-ZUVMKuY6QvU.thumbs/ZUVMKuY6QvU_000037.jpg",
+    comments: []
+  },
+  {
+    id: "lotr-balenciaga",
+    title: "Lord of the Rings by Balenciaga (AI Parody)",
+    description: "Middle-earth hits the runway with hobbits, elves, and wizards sporting razor-sharp tailoring and sunglasses in this AI-generated spoof.",
+    magnetUrl: "magnet:?xt=urn:btih:863ac3a69d99ffcc9e626bba1090488eced7beca&dn=Lord+of+the+Rings+by+Balenciaga&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-Tm6BlRMEny0/Tm6BlRMEny0.mp4",
+    category: "AI Parody",
+    uploader: "AI Parody Vault",
+    uploaderAvatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&auto=format&fit=crop&q=80",
+    views: 691800,
+    duration: "0:53",
+    uploadedAt: "10 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-Tm6BlRMEny0/youtube-Tm6BlRMEny0.thumbs/Tm6BlRMEny0_000029.jpg",
+    comments: []
+  },
+  {
+    id: "rick-and-morty-panavision",
+    title: "Rick and Morty - 1950's Super Panavision 70 (AI Trailer)",
+    description: "What if Rick and Morty were filmed as a grainy, Technicolor live-action 1950s sci-fi epic? This AI-generated trailer parody brings retro widescreen charm to the multiverse.",
+    magnetUrl: "magnet:?xt=urn:btih:165b1f989e7eb287e7d22ff094c120314246c4a8&dn=Rick+and+Morty+1950s+Super+Panavision+70&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-hHoltw65Wwg/hHoltw65Wwg.mp4",
+    category: "AI Parody",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 1124900,
+    duration: "1:05",
+    uploadedAt: "8 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-hHoltw65Wwg/youtube-hHoltw65Wwg.thumbs/hHoltw65Wwg_000037.jpg",
+    comments: [
+      {
+        id: "rmp1",
+        author: "PanavisionFan",
+        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80",
+        content: "The mid-century voiceover and practical-looking 1950s sci-fi sets crack me up every time.",
+        timestamp: "2 days ago",
+        likes: 52
+      }
+    ]
+  },
+  {
+    id: "futurama-panavision",
+    title: "Futurama - 1950's Super Panavision 70 (AI Trailer)",
+    description: "Planet Express gets a glorious 1950s Hollywood makeover in this AI-generated retro movie trailer parody complete with vintage grain and brassy narration.",
+    magnetUrl: "magnet:?xt=urn:btih:14ae34c634fe85c913c00eae8ac29b8002935c19&dn=Futurama+1950s+Super+Panavision+70&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-eSq26Owny68/eSq26Owny68.mp4",
+    category: "AI Parody",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 834200,
+    duration: "1:04",
+    uploadedAt: "8 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-eSq26Owny68/youtube-eSq26Owny68.thumbs/eSq26Owny68_000035.jpg",
+    comments: []
+  },
+  {
+    id: "indiana-jones-panavision",
+    title: "Indiana Jones - 1950's Super Panavision 70 (AI Trailer)",
+    description: "Raiders of the Lost Ark reimagined as a sweeping 1950s adventure matinee reel with dramatic AI-generated Technicolor cinematography.",
+    magnetUrl: "magnet:?xt=urn:btih:c96453c95e559c6535ddecc6e565327f7b553d57&dn=Indiana+Jones+1950s+Super+Panavision+70&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-F_h9ONw5y3w/F_h9ONw5y3w.mp4",
+    category: "AI Parody",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 749600,
+    duration: "1:02",
+    uploadedAt: "9 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-F_h9ONw5y3w/youtube-F_h9ONw5y3w.thumbs/F_h9ONw5y3w_000038.jpg",
+    comments: []
+  },
+  {
+    id: "friends-panavision",
+    title: "Friends - 1950's Super Panavision 70 (AI Trailer)",
+    description: "Central Perk jumps back four decades as an AI-generated 1950s sitcom-turned-epic trailer packed with mid-century coffeehouse fashion and glossy film grain.",
+    magnetUrl: "magnet:?xt=urn:btih:e0e2beb0dc1de2cda404a45c9a8bbd5c9e851774&dn=Friends+1950s+Super+Panavision+70&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-NCAW7WGmV3E/NCAW7WGmV3E.mp4",
+    category: "AI Parody",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 612300,
+    duration: "1:19",
+    uploadedAt: "7 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-NCAW7WGmV3E/youtube-NCAW7WGmV3E.thumbs/NCAW7WGmV3E_000042.jpg",
+    comments: []
+  },
+  {
+    id: "mandalorian-panavision",
+    title: "The Mandalorian - 1950s Super Panavision 70 (AI Trailer)",
+    description: "A galaxy far, far away rendered as a classic 1950s western-meets-sci-fi feature trailer complete with chrome armor and vintage Technicolor skies.",
+    magnetUrl: "magnet:?xt=urn:btih:ab17d59190ff224696aacb1d19dbaebd9bd85069&dn=The+Mandalorian+1950s+Super+Panavision+70&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-S4KNggpIUK0/S4KNggpIUK0.mp4",
+    category: "AI Parody",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 688400,
+    duration: "1:16",
+    uploadedAt: "7 months ago",
+    thumbnailUrl: "https://archive.org/download/youtube-S4KNggpIUK0/youtube-S4KNggpIUK0.thumbs/S4KNggpIUK0_000040.jpg",
+    comments: []
+  },
+  {
+    id: "will-smith-spaghetti",
+    title: "Will Smith Eating Spaghetti (AI Video Meme Evolution)",
+    description: "The quintessential benchmark meme of generative video: a surreal, hilarious AI parody clip celebrating how absurdly far text-to-video pasta eating has come.",
+    magnetUrl: "magnet:?xt=urn:btih:23bb637b6694c1d22a7b22875c16876f61a5e21d&dn=Will+Smith+Eating+Spaghetti+AI&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/will-smith-eating-spaghetti/Will%20Smith%20Eating%20Spaghetti%20Ai%20Video%202024.mp4",
+    category: "AI Parody",
+    uploader: "AI Meme Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+    views: 1543200,
+    duration: "1:19",
+    uploadedAt: "6 months ago",
+    thumbnailUrl: "https://archive.org/download/will-smith-eating-spaghetti/will-smith-eating-spaghetti.thumbs/Will%20Smith%20eating%20Spaghetti%20(Ultimate%20Edition)_000149.jpg",
+    comments: [
+      {
+        id: "wss1",
+        author: "DiffusionHumor",
+        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80",
+        content: "The true Turing test of AI video generation. Never gets old!",
+        timestamp: "1 day ago",
+        likes: 64
+      }
+    ]
   }
 ];
 
-export const CATEGORIES = ["All", "Kids", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];
+export const CATEGORIES = ["All", "AI Parody", "Music", "Kids", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];
