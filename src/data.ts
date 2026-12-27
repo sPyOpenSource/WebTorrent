@@ -785,7 +785,175 @@ export const INITIAL_VIDEOS: VideoTorrent[] = [
         likes: 64
       }
     ]
+  },
+  {
+    id: "laozuzong-s1",
+    title: "老祖宗的情债，压不住了（98集）AI短剧 第一季",
+    description: "Popular 98-episode AI-generated fantasy romance short drama (AI短剧) blending ancient cultivation legends, modern twists, and cliffhanger episodic storytelling.",
+    magnetUrl: "magnet:?xt=urn:btih:ef4c53cb586bc114016992529365268d19efa532&dn=Laozuzong+AI+Drama+S1&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/98-ai-2026-unich/%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%EF%BC%8898%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+    category: "AI Drama",
+    uploader: "AI短剧剧场",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 928400,
+    duration: "2:31:53",
+    uploadedAt: "2 months ago",
+    thumbnailUrl: "https://archive.org/download/98-ai-2026-unich/98-ai-2026-unich.thumbs/%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%EF%BC%8898%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_004560.jpg",
+    comments: [
+      {
+        id: "lzz1",
+        author: "短剧追更党",
+        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80",
+        content: "一口气刷完98集太上头了，AI分镜和节奏越来越像真人电视剧！",
+        timestamp: "2 days ago",
+        likes: 41
+      }
+    ]
+  },
+  {
+    id: "laozuzong-s2-ep01",
+    title: "老祖宗的情债，压不住了 第二季 EP01（255集）AI短剧",
+    description: "Season 2 continuation of the hit AI-generated fantasy drama series featuring expanded storylines, new rivalries, and dramatic confrontations.",
+    magnetUrl: "magnet:?xt=urn:btih:ceed801d2ea3dfa9c32ec405d12304ab78c8948e&dn=Laozuzong+AI+Drama+S2+EP01&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/ep-01-255-ai-2026-unich_202610/EP-01%20-%20%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88255%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)%20Unich.ia.mp4",
+    category: "AI Drama",
+    uploader: "AI短剧剧场",
+    uploaderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+    views: 541200,
+    duration: "2:13:03",
+    uploadedAt: "1 month ago",
+    thumbnailUrl: "https://archive.org/download/ep-01-255-ai-2026-unich_202610/ep-01-255-ai-2026-unich_202610.thumbs/EP-01%20-%20%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88255%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)%20Unich_004020.jpg",
+    comments: []
+  },
+  {
+    id: "kejin-chengdi",
+    title: "氪金成帝（341集）AI玄幻短剧",
+    description: "An epic 341-episode AI-generated xuanhuan power-fantasy drama series following an underdog who levels up through an unconventional system to ascend the throne.",
+    magnetUrl: "magnet:?xt=urn:btih:de12006770a55ebb71b36edc30123cc7f20da947&dn=Kejin+Chengdi+AI+Drama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/341-ai-2026-unich/%E6%B0%AA%E9%87%91%E6%88%90%E5%B8%9D%EF%BC%88341%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+    category: "AI Drama",
+    uploader: "AI玄幻频道",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 814300,
+    duration: "5:36:03",
+    uploadedAt: "2 months ago",
+    thumbnailUrl: "https://archive.org/download/341-ai-2026-unich/341-ai-2026-unich.thumbs/%E6%B0%AA%E9%87%91%E6%88%90%E5%B8%9D%EF%BC%88341%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_010050.jpg",
+    comments: []
+  },
+  {
+    id: "guojiang-yijie-s1",
+    title: "国降异界（137集）AI奇幻短剧 第一季",
+    description: "An AI-generated isekai adventure drama (137 episodes) where modern civilization suddenly crosses into a mystical fantasy realm full of monsters and ancient empires.",
+    magnetUrl: "magnet:?xt=urn:btih:40270a01ba413de4dc94def4b69ce0e04667113a&dn=Guojiang+Yijie+AI+Drama+S1&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/137-ai-2026-unich/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%EF%BC%88137%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+    category: "AI Drama",
+    uploader: "AI玄幻频道",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 492100,
+    duration: "2:11:46",
+    uploadedAt: "3 months ago",
+    thumbnailUrl: "https://archive.org/download/137-ai-2026-unich/137-ai-2026-unich.thumbs/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%EF%BC%88137%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_003960.jpg",
+    comments: []
+  },
+  {
+    id: "guojiang-yijie-s2",
+    title: "国降异界 第二季（150集）AI奇幻短剧",
+    description: "Season 2 of the AI-generated otherworld drama series raising the stakes with larger battles, shifting alliances, and deeper world-building.",
+    magnetUrl: "magnet:?xt=urn:btih:fad5fe42e0629135f16b54c748d44d8e1b220beb&dn=Guojiang+Yijie+AI+Drama+S2&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/150-ai-2026-unich/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88150%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+    category: "AI Drama",
+    uploader: "AI玄幻频道",
+    uploaderAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80",
+    views: 378900,
+    duration: "2:08:00",
+    uploadedAt: "2 months ago",
+    thumbnailUrl: "https://archive.org/download/150-ai-2026-unich/150-ai-2026-unich.thumbs/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88150%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_003840.jpg",
+    comments: []
+  },
+  {
+    id: "zhujiuyin-s2",
+    title: "烛九阴 第二季（100集）AI神话短剧",
+    description: "Inspired by ancient Chinese mythology, this 100-episode AI-generated drama weaves together legendary beasts, mystical powers, and suspenseful twists.",
+    magnetUrl: "magnet:?xt=urn:btih:486b926a4b340079447dabb462ec2688c376d7f3&dn=Zhujiuyin+S2+AI+Drama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/100-ai-2026-unich/%E7%83%9B%E4%B9%9D%E9%98%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88100%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+    category: "AI Drama",
+    uploader: "东方AI剧场",
+    uploaderAvatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80",
+    views: 426700,
+    duration: "2:10:30",
+    uploadedAt: "2 months ago",
+    thumbnailUrl: "https://archive.org/download/100-ai-2026-unich/100-ai-2026-unich.thumbs/%E7%83%9B%E4%B9%9D%E9%98%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88100%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_003900.jpg",
+    comments: []
+  },
+  {
+    id: "rixin-358-romance",
+    title: "日薪358，校草成了我男友（144集）AI都市甜宠短剧",
+    description: "A lighthearted 144-episode AI-generated campus romance comedy drama about an ordinary student whose part-time job unexpectedly pairs her with the school's most popular heartthrob.",
+    magnetUrl: "magnet:?xt=urn:btih:20566a5da78f5bb080ee05d525beab041a3477fd&dn=Rixin+358+AI+Romance+Drama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/358-144-ai-2026-unich/%E6%97%A5%E8%96%AA358%EF%BC%8C%E6%A0%A1%E8%8D%89%E6%88%90%E4%BA%86%E6%88%91%E7%94%B7%E5%8F%8B%EF%BC%88144%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+    category: "AI Drama",
+    uploader: "AI短剧剧场",
+    uploaderAvatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80",
+    views: 518900,
+    duration: "2:12:53",
+    uploadedAt: "1 month ago",
+    thumbnailUrl: "https://archive.org/download/358-144-ai-2026-unich/358-144-ai-2026-unich.thumbs/%E6%97%A5%E8%96%AA358%EF%BC%8C%E6%A0%A1%E8%8D%89%E6%88%90%E4%BA%86%E6%88%91%E7%94%B7%E5%8F%8B%EF%BC%88144%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich_003960.jpg",
+    comments: []
+  },
+  {
+    id: "nothing-forever-ai-sitcom",
+    title: "Nothing, Forever - AI-Generated Endless Sitcom (35 min)",
+    description: "Highlights from the famous generative AI sitcom stream—an endless, surreal 3D-animated TV show written and voiced live by AI models in homage to classic 1990s sitcoms.",
+    magnetUrl: "magnet:?xt=urn:btih:982ddbfe9a93f5cc8b9685c32026bb98f0ee8436&dn=Nothing+Forever+AI+Sitcom&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/youtube-ZTEaT9gHZb4/ZTEaT9gHZb4.mp4",
+    category: "AI Drama",
+    uploader: "Generative TV Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+    views: 684320,
+    duration: "35:35",
+    uploadedAt: "1 year ago",
+    thumbnailUrl: "https://archive.org/download/youtube-ZTEaT9gHZb4/youtube-ZTEaT9gHZb4.thumbs/ZTEaT9gHZb4_001135.jpg",
+    comments: [
+      {
+        id: "nf1",
+        author: "LateNightAI",
+        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80",
+        content: "Watching an AI endlessly improvise awkward apartment banter with a laugh track is oddly mesmerizing.",
+        timestamp: "5 days ago",
+        likes: 37
+      }
+    ]
+  },
+  {
+    id: "caged-ai-drama",
+    title: "Caged - Dark Fantasy of the 1960s (AI Drama Short)",
+    description: "An atmospheric AI-generated short drama styled after 1960s European dark fantasy television, showcasing moody cinematography and surreal storytelling.",
+    magnetUrl: "magnet:?xt=urn:btih:36ec4cd8d740bbb6bce7a53c30251afabc160ce9&dn=Caged+AI+Drama+Short&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/caged-dark-fantasy-of-the-1960s-ai-film/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM.mp4",
+    category: "AI Drama",
+    uploader: "Retro AI Cinema",
+    uploaderAvatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80",
+    views: 214500,
+    duration: "1:47",
+    uploadedAt: "6 months ago",
+    thumbnailUrl: "https://archive.org/download/caged-dark-fantasy-of-the-1960s-ai-film/caged-dark-fantasy-of-the-1960s-ai-film.thumbs/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM_000055.jpg",
+    comments: []
+  },
+  {
+    id: "blue-spectrum-ai-drama",
+    title: "Blue Spectrum - AI Sci-Fi Drama Short Film",
+    description: "An experimental AI-generated sci-fi drama short crafted with Midjourney and Runway Gen-2, evoking neon-lit cybernetic mystery.",
+    magnetUrl: "magnet:?xt=urn:btih:abce57422a40da81e1369e1eae719821c7886b1c&dn=Blue+Spectrum+AI+Drama&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=wss%3A%2F%2Ftracker.fastcast.nz&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+    fallbackUrl: "https://archive.org/download/ai-film-blue-spectrum-ai-generated-short-video-5-midjourney-runway-gen-2/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2.mp4",
+    category: "AI Drama",
+    uploader: "Generative TV Archive",
+    uploaderAvatar: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80",
+    views: 173800,
+    duration: "1:34",
+    uploadedAt: "8 months ago",
+    thumbnailUrl: "https://archive.org/download/ai-film-blue-spectrum-ai-generated-short-video-5-midjourney-runway-gen-2/ai-film-blue-spectrum-ai-generated-short-video-5-midjourney-runway-gen-2.thumbs/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2_000050.jpg",
+    comments: []
   }
 ];
 
-export const CATEGORIES = ["All", "AI Parody", "Music", "Kids", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];
+export const CATEGORIES = ["All", "AI Drama", "AI Parody", "Music", "Kids", "Animation", "Comedy", "Sci-Fi", "Action", "Documentary", "Experimental", "Self-Seeded"];

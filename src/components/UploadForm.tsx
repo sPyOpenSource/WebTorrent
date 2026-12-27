@@ -315,6 +315,7 @@ export default function UploadForm({ onVideoCreated }: UploadFormProps) {
                   onChange={(e) => setCategory(e.target.value)}
                   className="bg-[#0A0A0B] border border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 text-white rounded-xl px-3 py-2.5 text-sm outline-none cursor-pointer"
                 >
+                  <option value="AI Drama">AI Drama</option>
                   <option value="AI Parody">AI Parody</option>
                   <option value="Music">Music</option>
                   <option value="Kids">Kids</option>

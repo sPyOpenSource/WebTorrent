@@ -171,7 +171,17 @@ export default function Player({ video, onStatsUpdate, liveSwarmStats }: PlayerP
       "indiana-jones-panavision": "https://archive.org/download/youtube-F_h9ONw5y3w/F_h9ONw5y3w.mp4",
       "friends-panavision": "https://archive.org/download/youtube-NCAW7WGmV3E/NCAW7WGmV3E.mp4",
       "mandalorian-panavision": "https://archive.org/download/youtube-S4KNggpIUK0/S4KNggpIUK0.mp4",
-      "will-smith-spaghetti": "https://archive.org/download/will-smith-eating-spaghetti/Will%20Smith%20Eating%20Spaghetti%20Ai%20Video%202024.mp4"
+      "will-smith-spaghetti": "https://archive.org/download/will-smith-eating-spaghetti/Will%20Smith%20Eating%20Spaghetti%20Ai%20Video%202024.mp4",
+      "laozuzong-s1": "https://archive.org/download/98-ai-2026-unich/%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%EF%BC%8898%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+      "laozuzong-s2-ep01": "https://archive.org/download/ep-01-255-ai-2026-unich_202610/EP-01%20-%20%E8%80%81%E7%A5%96%E5%AE%97%E7%9A%84%E6%83%85%E5%80%BA%EF%BC%8C%E5%8E%8B%E4%B8%8D%E4%BD%8F%E4%BA%86%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88255%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)%20Unich.ia.mp4",
+      "kejin-chengdi": "https://archive.org/download/341-ai-2026-unich/%E6%B0%AA%E9%87%91%E6%88%90%E5%B8%9D%EF%BC%88341%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+      "guojiang-yijie-s1": "https://archive.org/download/137-ai-2026-unich/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%EF%BC%88137%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+      "guojiang-yijie-s2": "https://archive.org/download/150-ai-2026-unich/%E5%9B%BD%E9%99%8D%E5%BC%82%E7%95%8C%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88150%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+      "zhujiuyin-s2": "https://archive.org/download/100-ai-2026-unich/%E7%83%9B%E4%B9%9D%E9%98%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%EF%BC%88100%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.mp4",
+      "rixin-358-romance": "https://archive.org/download/358-144-ai-2026-unich/%E6%97%A5%E8%96%AA358%EF%BC%8C%E6%A0%A1%E8%8D%89%E6%88%90%E4%BA%86%E6%88%91%E7%94%B7%E5%8F%8B%EF%BC%88144%E9%9B%86%EF%BC%89AI%E7%9F%AD%E5%89%A7%20(2026)_Unich.ia.mp4",
+      "nothing-forever-ai-sitcom": "https://archive.org/download/youtube-ZTEaT9gHZb4/ZTEaT9gHZb4.mp4",
+      "caged-ai-drama": "https://archive.org/download/caged-dark-fantasy-of-the-1960s-ai-film/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM/Caged%20-%20Dark%20Fantasy%20of%20the%201960s%20-%20AI%20FILM.mp4",
+      "blue-spectrum-ai-drama": "https://archive.org/download/ai-film-blue-spectrum-ai-generated-short-video-5-midjourney-runway-gen-2/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2/AI%20FILM%20-%20Blue%20Spectrum%20-%20AI%20generated%20short%20video%20%235%20%C2%A6%20Midjourney%2C%20Runway%20Gen-2.mp4"
     };
 
     let fallbackTriggered = false;
